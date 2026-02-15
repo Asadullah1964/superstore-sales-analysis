@@ -71,7 +71,7 @@ The dataset contains transactional sales records with the following key attribut
 
 Clone the repository:
 
-git clone https://github.com/yourusername/superstore-sales-analysis.git
+git clone https://github.com/Asadullah1964/superstore-sales-analysis.git
 
 Install required dependencies:
 
